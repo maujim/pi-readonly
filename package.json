@@ -1,0 +1,11 @@
+{
+  "name": "pi-readonly",
+  "version": "0.1.0",
+  "description": "Pi extension that adds /readonly to disable write-capable tools",
+  "keywords": ["pi-package", "pi-extension", "readonly", "tools"],
+  "author": "Mukund",
+  "license": "MIT",
+  "pi": {
+    "extensions": ["./extensions"]
+  }
+}
